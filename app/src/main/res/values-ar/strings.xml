@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">الصلاة العالمية والقبلة</string>
+    <string name="fajr">الفجر</string>
+    <string name="sunrise">الشروق</string>
+    <string name="dhuhr">الظهر</string>
+    <string name="asr">العصر</string>
+    <string name="sunset">الغروب</string>
+    <string name="maghrib">المغرب</string>
+    <string name="isha">العشاء</string>
+    <string name="qibla">القبلة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="monthly_calendar">التقويم الشهري</string>
+    <string name="next_prayer_in">الصلاة القادمة في</string>
+    <string name="calculation_method">طريقة الحساب</string>
+    <string name="asr_juristic">طريقة حساب العصر</string>
+    <string name="high_latitude_rule">قاعدة خطوط العرض العالية</string>
+    <string name="notifications">التنبيهات</string>
+    <string name="save">حفظ</string>
+    <string name="location_permission_denied">تم رفض إذن الموقع. استخدام الموقع الافتراضي.</string>
+</resources>
