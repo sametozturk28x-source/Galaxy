@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Küresel Namaz &amp; Kıble</string>
+    <string name="fajr">İmsak</string>
+    <string name="sunrise">Güneş</string>
+    <string name="dhuhr">Öğle</string>
+    <string name="asr">İkindi</string>
+    <string name="sunset">Akşam</string>
+    <string name="maghrib">Akşam</string>
+    <string name="isha">Yatsı</string>
+    <string name="qibla">Kıble</string>
+    <string name="settings">Ayarlar</string>
+    <string name="monthly_calendar">Aylık Takvim</string>
+    <string name="next_prayer_in">Sıradaki vakte kalan</string>
+    <string name="calculation_method">Hesaplama Yöntemi</string>
+    <string name="asr_juristic">Asr Hesaplama Yöntemi</string>
+    <string name="high_latitude_rule">Yüksek Enlem Kuralı</string>
+    <string name="notifications">Bildirimler</string>
+    <string name="save">Kaydet</string>
+    <string name="location_permission_denied">Konum izni reddedildi. Varsayılan konum kullanılıyor.</string>
+</resources>
